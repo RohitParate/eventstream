@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-react-app *)",
+      "Bash(npm install *)",
+      "Bash(docker compose *)",
+      "Bash(mv /Users/rohitparate/Documents/Projects/Java/EventStreamApp/eventstream/DockerFile /Users/rohitparate/Documents/Projects/Java/EventStreamApp/eventstream/DockerFile_temp)",
+      "Bash(mv /Users/rohitparate/Documents/Projects/Java/EventStreamApp/eventstream/DockerFile_temp /Users/rohitparate/Documents/Projects/Java/EventStreamApp/eventstream/Dockerfile)",
+      "Bash(mv /Users/rohitparate/Documents/Projects/Java/EventStreamApp/event-stream-frontend/DockerFile /Users/rohitparate/Documents/Projects/Java/EventStreamApp/event-stream-frontend/DockerFile_temp)",
+      "Bash(mv /Users/rohitparate/Documents/Projects/Java/EventStreamApp/event-stream-frontend/DockerFile_temp /Users/rohitparate/Documents/Projects/Java/EventStreamApp/event-stream-frontend/Dockerfile)",
+      "Bash(docker version *)"
+    ]
+  }
+}
